@@ -1,8 +1,8 @@
-<?php 
-    $buah = ["Apel", "Jeruk", "Mangga", "Pisang", "Anggur"];
+<?php
+$buah = ['Apel', 'Jeruk', 'Mangga', 'Pisang', 'Anggur'];
 
-    for ($i=0; $i<5; $i++){
-        $nomor = $i + 1; 
-        echo $nomor . ". " . $buah[$i] . "<br>";
-    }
+echo "Daftar Buah :<br>";
+for ($i = 0; $i < count($buah); $i++) {
+    echo ($i + 1) . ". " . $buah[$i] . "<br>";
+}
 ?>
